@@ -156,3 +156,67 @@ footer {
   color: #666666;
   font-size: 14px;
 }
+
+/* Tối ưu giao diện cho điện thoại (màn hình nhỏ hơn 768px) */
+@media (max-width: 768px) {
+  .hero {
+    height: auto;
+    min-height: 100vh;
+    padding: 15px 15px 30px 15px;
+  }
+
+  /* Xếp lại thanh menu gọn gàng trên điện thoại */
+  .navbar {
+    flex-direction: column;
+    border-radius: 20px; /* Bo góc mềm thay vì phình tròn */
+    padding: 14px 16px;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .logo {
+    justify-content: center;
+  }
+
+  .logo-text {
+    text-align: left;
+  }
+
+  .menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 14px;
+  }
+
+  .menu a {
+    margin: 0;
+    font-size: 14px;
+    white-space: nowrap; /* Không bị rớt chữ từng từ */
+  }
+
+  .btn-link {
+    font-size: 13px;
+  }
+
+  /* Thu nhỏ tiêu đề để lộ rõ ảnh con dúi */
+  .hero-content {
+    padding-left: 0;
+    margin-top: 40px;
+  }
+
+  .hero-content h1 {
+    font-size: 38px;
+    line-height: 1.15;
+  }
+
+  .sticker-top {
+    font-size: 28px;
+    margin-left: 40px;
+    margin-bottom: -4px;
+  }
+
+  .sticker-bottom {
+    font-size: 26px;
+  }
+}
